@@ -135,8 +135,7 @@ public class MiddlewaresTest {
 
   @Test
   public void asShouldSerializeObjectAsJson() throws Exception {
-      @com.fasterxml.jackson.annotation.JsonPropertyOrder({"theString","theInteger"})
-      class TestData {
+    class TestData {
       public String theString = "hi";
       public int theInteger = 42;
     }
